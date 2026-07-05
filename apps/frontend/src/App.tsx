@@ -1,15 +1,24 @@
+import { useState } from "react";
 import "../styles/globals.css";
+import { Form } from "./components/Form";
 import { Button } from "./components/ui/button";
 import { Input } from "./components/ui/input";
+import { Result } from "./components/Result";
+import { Interview } from "./components/Interview";
+import { Toaster } from "sonner";
 
 export function App() {
+
+  const [page, setpage] = useState<"form" | "interview" | "result">("form");
+
   return (
-    <div className="h-screen w-screen flex justify-center items-center">
-      <div>
-        <Input placeholder="LinkedIn URL"/>
-        <Input placeholder="GitHub URL"/>
-        <Button>Start Interview</Button>
-      </div>
+    <div>
+
+      {page == "form" && <Form />}
+      {page == "interview" && <Interview />}
+      {page == "result" && <Result />}
+      <Toaster />
+
     </div>
   );
 }

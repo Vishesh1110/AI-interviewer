@@ -1,6 +1,6 @@
 # AI Interviewer
 
-AI Interviewer is a Bun and TypeScript monorepo which conducts interviews based on the candidate's profile.
+AI Interviewer is a platform which conducts interviews in which a full duplex conversation takes place where an AI voice asks you questions and a based on the candidate's profile and validates/analyses your answers
 
 ## Project Structure
 

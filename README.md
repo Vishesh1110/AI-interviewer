@@ -1,6 +1,6 @@
 # AI Interviewer
 
-AI Interviewer is a platform which conducts interviews where a full duplex conversation takes place in which an AI voice asks you questions, based on the candidate's profile, and validates/analyses your answers
+AI Interviewer is a platform that conducts interviews in which an AI voice asks the candidate questions based on their profile, and validates/analyzes their answers in a full-duplex conversation.
 
 ## Project Structure
 
